@@ -8,18 +8,15 @@
 
 <!--
   ============================================================
-  BEFORE YOU PUBLISH — find and replace these placeholders:
-    1. "Storefront"        → your company name (also in <title> and footer)
-    2. "[Your Town]"       → your town / neighborhood
-    3. "hello@example.com" → your real email
-    4. "(555) 000-0000"    → your real phone, or delete that line
-    5. "YOUR-WEB3FORMS-ACCESS-KEY" → free key from web3forms.com
+  STILL TO DO BEFORE THIS IS FINISHED:
+    1. "(555) 000-0000"    → your real phone, or delete that line
+    2. "YOUR-WEB3FORMS-ACCESS-KEY" → free key from web3forms.com
 
-  HOSTING: Cloudflare Pages serves static files only — it has no
-  built-in form handling, so the form posts to Web3Forms, which
-  emails submissions to whatever address the key is registered to.
-  Swap in a different endpoint (Formspree, Basin, etc.) by changing
-  the form's action and hidden fields — the markup stays the same.
+  HOSTING: this runs as a Cloudflare Worker serving static assets.
+  Cloudflare has no built-in form handling, so the form posts to
+  Web3Forms, which emails submissions to whatever address the key
+  is registered to. For CLIENT sites, generate the key with the
+  CLIENT's email so inquiries go straight to them.
   ============================================================
 -->
 
@@ -417,7 +414,7 @@ p{margin:0 0 1em}
 
 <header class="hdr">
   <div class="wrap hdr__in">
-    <a class="brand" href="#top"><span class="brand__dot"></span>Storefront</a>
+    <a class="brand" href="#top"><span class="brand__dot"></span>Curbside Web</a>
     <nav class="nav">
       <a href="#work">The problem</a>
       <a href="#pricing">Pricing</a>
@@ -546,8 +543,8 @@ p{margin:0 0 1em}
         <div class="card__tag">Option 01</div>
         <h3>Redesign</h3>
         <p class="card__desc">You already have a site. We rebuild it properly, bring your content across, and switch it over without you going offline.</p>
-        <div class="card__price">$500</div>
-        <div class="card__per">ONE-TIME · TYPICALLY 3–4 WEEKS</div>
+        <div class="card__price">$650</div>
+        <div class="card__per">ONE-TIME · TYPICALLY 2–3 WEEKS</div>
         <ul>
           <li>Rebuilt to work on phones, tablets and desktop</li>
           <li>All existing text, photos and menus carried over</li>
@@ -563,8 +560,8 @@ p{margin:0 0 1em}
         <div class="card__tag">Option 02</div>
         <h3>New website</h3>
         <p class="card__desc">You have no site, or nothing worth keeping. We start from a blank page — which is often the simpler job.</p>
-        <div class="card__price">$350</div>
-        <div class="card__per">ONE-TIME · TYPICALLY 2–3 WEEKS</div>
+        <div class="card__price">$500</div>
+        <div class="card__per">ONE-TIME · TYPICALLY 1–2 WEEKS</div>
         <ul>
           <li>Built to work on phones, tablets and desktop</li>
           <li>Structure and page layout designed around your business</li>
@@ -653,7 +650,7 @@ p{margin:0 0 1em}
            the CLIENT's email so inquiries go straight to them. -->
       <input type="hidden" name="access_key" value="YOUR-WEB3FORMS-ACCESS-KEY">
       <input type="hidden" name="subject" value="New website inquiry from your site">
-      <input type="hidden" name="from_name" value="Storefront website">
+      <input type="hidden" name="from_name" value="Curbside Web website">
       <label class="hp">Leave this empty <input type="checkbox" name="botcheck"></label>
 
       <div class="row">
@@ -686,8 +683,8 @@ p{margin:0 0 1em}
       <div class="field">
         <label for="f-type">What do you need?</label>
         <select id="f-type" name="project-type">
-          <option>A redesign of my current site — $500</option>
-          <option>A new website from scratch — $350</option>
+          <option>A redesign of my current site — $650</option>
+          <option>A new website from scratch — $500</option>
           <option>Not sure yet — tell me what you'd recommend</option>
         </select>
       </div>
@@ -706,7 +703,7 @@ p{margin:0 0 1em}
 
 <footer class="ftr">
   <div class="wrap ftr__in">
-    <a class="brand" href="#top"><span class="brand__dot"></span>Storefront</a>
+    <a class="brand" href="#top"><span class="brand__dot"></span>Curbside Web</a>
     <span class="ftr__slog">From outdated to outstanding</span>
     <small>Built in New Jersey. &copy; 2026</small>
   </div>
